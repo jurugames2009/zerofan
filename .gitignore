@@ -1,0 +1,12 @@
+# ROMs, referencias locales y salidas generadas: no distribuir ni versionar.
+rom/
+ref/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+out/

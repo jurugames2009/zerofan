@@ -1,0 +1,50 @@
+{
+  "instructions": "Edita overrides por ID; category usa CATEGORIES y bbox=[x0,y0,x1,y1] inclusivo. row/column y row_bands son sólo metadatos de revisión; no confirman poses ni efectos.",
+  "row_bands": [
+    [
+      2,
+      62
+    ],
+    [
+      71,
+      136
+    ],
+    [
+      145,
+      210
+    ],
+    [
+      219,
+      293
+    ],
+    [
+      302,
+      355
+    ],
+    [
+      364,
+      470
+    ],
+    [
+      478,
+      522
+    ],
+    [
+      531,
+      596
+    ],
+    [
+      605,
+      674
+    ],
+    [
+      683,
+      732
+    ],
+    [
+      741,
+      791
+    ]
+  ],
+  "overrides": {}
+}
